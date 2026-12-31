@@ -1,0 +1,6 @@
+{
+  "name": "Sancak Cephesi",
+  "description": "Er'den Mareşal'e rütbe sistemi, 7 komutan, 6 asker sınıfı, tank ve savaş uçaklarıyla 2D komutan gözünden çok oyunculu taktik savaş oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

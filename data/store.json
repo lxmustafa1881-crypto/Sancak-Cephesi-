@@ -1,0 +1,147 @@
+{
+  "sessionSecret": "742cb038fd7906d014e75e14d8891d4bc26d71bd96e89ab3a385255208bc0345",
+  "accounts": {
+    "komutanmustafa": {
+      "usernameKey": "komutanmustafa",
+      "username": "KomutanMustafa",
+      "passwordSalt": "6b27f0969d9175ad77cb44fbc2cecf31",
+      "passwordHash": "3be7733d0c126ca49742832c7eb1103b21bd83a3aa2ff4f95af4461b9a3610c4a88be40a6b861ee5da7efc9ddb3994dc44a10268822f25f94449db279ed8eec0",
+      "achievementPoints": 0,
+      "money": 0,
+      "wins": 0,
+      "losses": 0,
+      "unlockedCommanders": [
+        "mehmet"
+      ],
+      "unlockedSoldiers": [
+        "piyade",
+        "antitank",
+        "antiucak"
+      ],
+      "unlockedVehicles": [
+        "altay",
+        "fvs",
+        "fvs1",
+        "kaan"
+      ],
+      "selectedCommander": "mehmet",
+      "selectedSoldiers": [
+        "piyade",
+        "antitank",
+        "antiucak"
+      ],
+      "selectedVehicles": [
+        "altay",
+        "fvs",
+        "fvs1",
+        "kaan"
+      ],
+      "inventory": [],
+      "awardedMatchIds": [],
+      "bannedPermanent": false,
+      "bannedUntil": null,
+      "banReason": null,
+      "createdAt": "2026-12-30T20:17:01.253Z"
+    },
+    "mustafafrizcthe1": {
+      "usernameKey": "mustafafrizcthe1",
+      "username": "MustafaFrizcthe1",
+      "passwordSalt": "b6c9798e456ea332b37eeeceb6bbff56",
+      "passwordHash": "86405fcdabb39f06f03627724653352ea47c30d3710c3421b82a68b61d9d83327c98847fc022ed9eb09af97f0668fb7501f72b00141357795d6dd09fd5766c1e",
+      "achievementPoints": 0,
+      "money": 0,
+      "wins": 0,
+      "losses": 0,
+      "unlockedCommanders": [
+        "mehmet"
+      ],
+      "unlockedSoldiers": [
+        "piyade",
+        "antitank",
+        "antiucak"
+      ],
+      "unlockedVehicles": [
+        "altay",
+        "fvs",
+        "fvs1",
+        "kaan"
+      ],
+      "selectedCommander": "mehmet",
+      "selectedSoldiers": [
+        "piyade",
+        "antitank",
+        "antiucak"
+      ],
+      "selectedVehicles": [
+        "altay",
+        "fvs",
+        "fvs1",
+        "kaan"
+      ],
+      "inventory": [],
+      "awardedMatchIds": [],
+      "bannedPermanent": false,
+      "bannedUntil": null,
+      "banReason": null,
+      "createdAt": "2026-12-31T16:24:17.004Z"
+    },
+    "adonistestoyuncu": {
+      "usernameKey": "adonistestoyuncu",
+      "username": "AdonisTestOyuncu",
+      "passwordSalt": "55956bb7f0c82e0ba67974308ad723b4",
+      "passwordHash": "d2181af95ab38148f48bb3c0d17b4f88d4d588edc00dfa87cb8f5ec2ab8b8adb29218e5c9b9907dd5db912270f6398f69e1f42f03f3c47c2c157b7b70c524be8",
+      "achievementPoints": 150,
+      "money": 600,
+      "wins": 1,
+      "losses": 0,
+      "unlockedCommanders": [
+        "mehmet"
+      ],
+      "unlockedSoldiers": [
+        "piyade",
+        "antitank",
+        "antiucak"
+      ],
+      "unlockedVehicles": [
+        "altay",
+        "fvs",
+        "fvs1",
+        "kaan"
+      ],
+      "selectedCommander": "mehmet",
+      "selectedSoldiers": [
+        "piyade",
+        "antitank",
+        "antiucak"
+      ],
+      "selectedVehicles": [
+        "altay",
+        "fvs",
+        "fvs1",
+        "kaan"
+      ],
+      "inventory": [],
+      "awardedMatchIds": [],
+      "bannedPermanent": false,
+      "bannedUntil": 1799342682240,
+      "banReason": "Adonis Güvenlik Sistemi: Adonis Test: Tüm düşmanları anında öldürme (1 hafta oto ban)",
+      "createdAt": "2026-12-31T17:24:42.240Z"
+    }
+  },
+  "tickets": [],
+  "announcements": [
+    {
+      "id": "welcome_1",
+      "title": "Sancak Cephesi Yayında",
+      "body": "5 sıralı sektör, 1000 canlı karargah, güncellenen uçak fiyatları (1000 Para) ve yeni mağaza sistemi aktif. İyi harekâtlar!",
+      "priority": "onemli",
+      "author": "Sistem",
+      "createdAt": "2026-12-30T20:16:09.411Z"
+    }
+  ],
+  "storeItems": [],
+  "moderators": {},
+  "adonisIncidents": [],
+  "adminCredential": null,
+  "adminResetPending": true
+}

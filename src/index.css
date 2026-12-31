@@ -1,0 +1,297 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100vh;
+    min-height: 100dvh;
+    width: 100%;
+    font-family: var(--font-sans);
+    background-color: #0e120f;
+    color: #eef1ec;
+  }
+
+  html:fullscreen,
+  html:-webkit-full-screen {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    margin: 0 !important;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body:fullscreen,
+  body:-webkit-full-screen {
+    width: 100% !important;
+    min-height: 100% !important;
+    height: auto !important;
+    max-width: none !important;
+    max-height: none !important;
+    margin: 0 !important;
+    overflow-x: hidden;
+    overflow-y: visible;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Boot Loading Tank Track Animation */
+@keyframes tankDrive {
+  0% {
+    transform: translateX(-260px);
+  }
+  100% {
+    transform: translateX(calc(100vw + 260px));
+  }
+}
+
+@keyframes tankBob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-2.5px);
+  }
+}
+
+@keyframes trackWheel {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes dustPuff {
+  0% {
+    opacity: 0.55;
+    transform: translate(0, 0) scale(0.7);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-54px, -18px) scale(2.1);
+  }
+}
+
+/* Match Loading Jet Flyby Animation */
+@keyframes jetFly {
+  0% {
+    transform: translateX(-360px) translateY(18px) scale(0.95);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(calc(100vw + 360px)) translateY(-24px) scale(1.06);
+    opacity: 0;
+  }
+}
+
+@keyframes afterburner {
+  0%, 100% {
+    transform: scaleX(0.92);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scaleX(1.22);
+    opacity: 1;
+  }
+}
+
+@keyframes contrailStretch {
+  0% {
+    transform: scaleX(0.2);
+    opacity: 0;
+  }
+  45% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 0.08;
+  }
+}
+
+@keyframes radarSweep {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-tank-drive {
+  animation: tankDrive 3.8s linear infinite;
+}
+
+.animate-tank-bob {
+  animation: tankBob 0.36s ease-in-out infinite;
+}
+
+.animate-track-wheel {
+  animation: trackWheel 0.55s linear infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-dust-1 {
+  animation: dustPuff 0.9s ease-out infinite;
+}
+
+.animate-dust-2 {
+  animation: dustPuff 0.9s ease-out 0.3s infinite;
+}
+
+.animate-dust-3 {
+  animation: dustPuff 0.9s ease-out 0.6s infinite;
+}
+
+.animate-jet-fly {
+  animation: jetFly 4s cubic-bezier(0.22, 0.61, 0.36, 1) infinite;
+}
+
+.animate-afterburner {
+  animation: afterburner 0.09s ease-in-out infinite;
+  transform-origin: right center;
+}
+
+.animate-contrail {
+  animation: contrailStretch 4s ease-out infinite;
+  transform-origin: left center;
+}
+
+.animate-radar-sweep {
+  animation: radarSweep 4s linear infinite;
+}
+
+/* Custom subtle tactical scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111612;
+}
+::-webkit-scrollbar-thumb {
+  background: #334036;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4b5d4f;
+}
+
+@keyframes soldierMarch {
+  0% {
+    transform: translateX(-140px);
+  }
+  100% {
+    transform: translateX(calc(100vw + 140px));
+  }
+}
+
+@keyframes soldierBob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  25%, 75% {
+    transform: translateY(-4px);
+  }
+  50% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes legSwingA {
+  0%, 100% {
+    transform: rotate(-22deg);
+  }
+  50% {
+    transform: rotate(22deg);
+  }
+}
+
+@keyframes legSwingB {
+  0%, 100% {
+    transform: rotate(22deg);
+  }
+  50% {
+    transform: rotate(-22deg);
+  }
+}
+
+.animate-soldier-march {
+  animation: soldierMarch 4.2s linear infinite;
+}
+
+.animate-soldier-bob {
+  animation: soldierBob 0.7s ease-in-out infinite;
+}
+
+.animate-leg-swing-a {
+  animation: legSwingA 0.7s ease-in-out infinite;
+}
+
+.animate-leg-swing-b {
+  animation: legSwingB 0.7s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-tank-drive,
+  .animate-tank-bob,
+  .animate-track-wheel,
+  .animate-dust-1,
+  .animate-dust-2,
+  .animate-dust-3,
+  .animate-jet-fly,
+  .animate-afterburner,
+  .animate-radar-sweep,
+  .animate-soldier-march,
+  .animate-soldier-bob,
+  .animate-leg-swing-a,
+  .animate-leg-swing-b {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* Global mobile landscape enforcement overlay (Main Menu, Auth, Admin/Mod, Battle) */
+.landscape-guard {
+  display: none;
+}
+
+@media (orientation: portrait) and (max-width: 900px) {
+  .landscape-guard {
+    display: flex;
+  }
+}
+
